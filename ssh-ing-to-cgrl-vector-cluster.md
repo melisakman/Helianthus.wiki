@@ -1,5 +1,5 @@
 # Connecting to cgrl vector cluster for the first time
-The first thing you would like to do is get access to cgrl. Here is the [form](http://qb3.berkeley.edu/qb3/cgrl/docs/CGRLApplication.pdf) to do that:
+The first thing you would like to do is get access to cgrl. Here is the [form](http://qb3.berkeley.edu/qb3/cgrl/docs/CGRLApplication.pdf) to do that.
 
 But first simply send an e-mail to Jason Huff (cgrl coordinator) at cgrl@berkeley.edu. 
 
