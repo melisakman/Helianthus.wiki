@@ -1,0 +1,1 @@
+It is a very good practice to use git for backing up your scripts, synching with your local computer and version control.
