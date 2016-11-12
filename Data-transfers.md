@@ -6,7 +6,7 @@ But you still use the same system for the password. Yep, the combination of your
 
 Another way to get to this node is to directly ssh from the login node. So after you do:
 
-$ ssh UserName@brc.brc.berkeley.edu
+$ ssh UserName@hpc.brc.berkeley.edu
 
 You simply do:
 
