@@ -6,5 +6,5 @@ After you get your log-in details, follow the steps [here](http://research-it.be
 
 `ssh yourUserName@hpc.brc.berkeley.edu`
 
-You will be prompted for a password and now you enter your password followed by the 6-digit number created by google authenticator. I am afraid you need to do this every time you ssh to the cluster as well as when you are transferring files through scp (and we will talk about that too) You should be hooked to CGRL after you enter your password.
+You will be prompted for a password and now you enter your password followed by the 6-digit number created by google authenticator. I am afraid you need to do this every time you ssh to the cluster as well as when you are transferring files through scp (and we will talk about that too). You should be hooked to CGRL after you enter your password.
 
