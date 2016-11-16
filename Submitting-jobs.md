@@ -1,6 +1,6 @@
 On the cluster we submit jobs through a slurm protocol that manages job queues. There are many examples in the shells folder that you can explore. The regular slurm script looks like this:
 
-\#!/bin/bash 
+`\#!/bin/bash 
 
 \#SBATCH -D yourWorkingDirectory
 
@@ -31,3 +31,6 @@ On the cluster we submit jobs through a slurm protocol that manages job queues. 
 module load yourProgram 
 
 srun yourjob
+
+
+`
