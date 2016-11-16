@@ -27,5 +27,7 @@ On the cluster we submit jobs through a slurm protocol that manages job queues. 
 \#SBATCH --mail-user=yourMailAddress
 
 \#SBATCH --mail-type=All
+
 module load yourProgram 
+
 srun yourjob
