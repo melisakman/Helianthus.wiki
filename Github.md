@@ -12,16 +12,22 @@ Let's talk about how git works. First make an empty file on this rep on your loc
 
 
 `$ cd YourRepository
+
 $ touch testFile #this will create an empty file
+
 $ git add -A #this adds all files to commit on github
+
 $ git commit -m "your version message" #commits your changes
+
 $ git push #pushes your changes to github repository`
 
 Now if you go to github site you should see this testFile there. Now ssh to the server to your local folder on /global/home/users/UserName. Create a folder called git (or bananas if you please), cd to that folder and again git clone your rep.
 
 
 `$ mkdir bananas
+
 $ cd bananas
+
 $ git clone https://github.com/YourGithubUserName/YourRepository.git`
 
 This will make a copy of your rep. One thing to keep in mind is to make sure that you do not make changes on your server and local computer before you commit one. If you change something on the server and not commit and push and then change something else on your local computer, you will create 2 branches when you push. And that will need some more advance git skill to fix it. So stay on the simple side and just do 1 change at a  time.
