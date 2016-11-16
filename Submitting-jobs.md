@@ -1,5 +1,5 @@
 On the cluster we submit jobs through a slurm protocol that manages job queues. You first create a slurm script that looks like this:
-#!/bin/bash 
+\#!/bin/bash 
 #SBATCH -D yourWorkingDirectory
 #SBATCH -J jobName
 #SBATCH --partition=vector
