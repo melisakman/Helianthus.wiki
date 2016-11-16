@@ -1,4 +1,4 @@
-On the cluster we submit jobs through a slurm protocol that manages job queues. You first create a slurm script that looks like this:
+On the cluster we submit jobs through a slurm protocol that manages job queues. There are many examples in the shells folder that you can explore. The regular slurm script looks like this:
 
 \#!/bin/bash 
 
