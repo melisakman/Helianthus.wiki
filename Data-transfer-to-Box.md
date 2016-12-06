@@ -2,12 +2,15 @@ Just like google drive, we also have unlimited storage space on Box. And if you 
 First ssh to the data transfer node on Savio:
 
 `$ ssh userName@dtn.brc.berkeley.edu`
+
 Then launch lftp:
 
 `$ lftp ftp.box.com`
+
 Then enter your user name and password (this password is n external password you created as explained in the first section of the link above: login to Box, go to account settings, create external password)
 
 `> user userName@berkeley.edu`
+
 You will be prompted for a password (the external password you created within box), enter that and you are in.
 
 From here you upload and download files with get and put functions like this:
@@ -15,6 +18,7 @@ From here you upload and download files with get and put functions like this:
 `get fileName`#from Box to Savio
 
 `put fileName`#from Savio to Box
+
 For multiple files:
 
 `mget fileNamePattern*`#from Box to Savio; here * is a wild card that replaces any character thereafter, so this would download files fileName1, fileName2, fileNameA, fileName_1 etc. all at once.
