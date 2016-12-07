@@ -21,6 +21,10 @@ From here you upload and download files with get and put functions like this:
 
 For multiple files:
 
-`mget fileNamePattern*`#from Box to Savio; here * is a wild card that replaces any character thereafter, so this would download files fileName1, fileName2, fileNameA, fileName_1 etc. all at once.
+`mget fileName*`#from Box to Savio; here * is a wild card that replaces any character thereafter, so this would download files fileName1, fileName2, fileNameA, fileName_1 etc. all at once.
 
 `mput fileNamePattern*`#from Savio to Box; here * is a wild card that replaces any character thereafter, so this would upload files fileName1, fileName2, fileNameA, fileName_1 etc. all at once.
+
+Yo exit lftp with
+
+`> bye`
