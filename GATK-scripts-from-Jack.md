@@ -7,21 +7,37 @@ bbmap/bbduk.sh in1=BCIS21_S74_L007_R1_001.fastq.gz in2=BCIS21_S74_L007_R2_001.fa
 
 
 #!/bin/bash
+
 #SBATCH --job-name=IMSWCbatch3
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=fc_blackman
+
 #SBATCH --partition=savio2
+
 #SBATCH --qos=savio_normal
+
 #SBATCH --nodes=1
+
 #SBATCH --cpus-per-task=20
+
 #SBATCH --mem=32000
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILE3.err
+
 #SBATCH --output=YOUR_STD_OUTFILE3.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
 #SBATCH --array=1-8
+
 
 #load any modules you'll need
 module load bwa/0.7.15
@@ -33,19 +49,34 @@ srun bwa mem -t 16 Mguttatus_256_v2.0.fa 2BCIS21_1.fq 2BCIS21_2.fq | samtools vi
 #Sort index and assign read groups
 
 #!/bin/bash
+
 #SBATCH --job-name=Picard31x
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio
+
 #SBATCH --qos=rosalind_savio_normal
+
 #SBATCH --mem-per-cpu=32G
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILEx.err
+
 #SBATCH --output=YOUR_STD_OUTFILEx.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
 #SBATCH --array=0-7
+
+
 
 #load any modules you'll need
 module load picard/2.4.1 
@@ -71,19 +102,34 @@ CREATE_INDEX=true
 
 
 #!/bin/bash
+
 #SBATCH --job-name=Picard31x
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio2_htc
+
 #SBATCH --qos=rosalind_htc2_normal
+
 #SBATCH --mem-per-cpu=110G
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILEx.err
+
 #SBATCH --output=YOUR_STD_OUTFILEx.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
 #SBATCH --array=0-3
+
+
 
 #load any modules you'll need
 module load picard/2.4.1 
@@ -104,20 +150,36 @@ CREATE_INDEX=true
 
 
 #!/bin/bash
+
 #SBATCH --job-name=GATKIMSWC24_2
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio2_htc
+
 #SBATCH --qos=rosalind_htc2_normal
+
 #SBATCH --mem-per-cpu=110G
+
 #SBATCH --nodes=1
+
 #SBATCH --ntasks=1
+
 #SBATCH --time=4-12:00:00
+
 #SBATCH --error=Scaf2.err
+
 #SBATCH --output=Scaf2.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
+
 
 #load any modules you'll need
 module load GATK/3.6
@@ -146,20 +208,36 @@ java -Xmx108G -jar /clusterfs/vector/home/groups/software/sl-6.x86_64/modules/Ge
 
 
 #!/bin/bash
+
 #SBATCH --job-name=GatTesta
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio2_htc
+
 #SBATCH --qos=rosalind_htc2_normal
+
 #SBATCH --mem-per-cpu=110G
+
 #SBATCH --nodes=1
+
 #SBATCH --ntasks=1
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILE2a.err
+
 #SBATCH --output=YOUR_STD_OUTFILE2a.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
+
 
 #load any modules you'll need
 module load GATK/3.6
@@ -175,20 +253,36 @@ java -Xmx108G -jar /clusterfs/vector/home/groups/software/sl-6.x86_64/modules/Ge
 #Standard Filtering
 
 #!/bin/bash
+
 #SBATCH --job-name=GatTesta
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio2_htc
+
 #SBATCH --qos=rosalind_htc2_normal
+
 #SBATCH --mem-per-cpu=110G
+
 #SBATCH --nodes=1
+
 #SBATCH --ntasks=1
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILE2a.err
+
 #SBATCH --output=YOUR_STD_OUTFILE2a.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
+
 
 #load any modules you'll need
 module load GATK/3.6
@@ -206,20 +300,36 @@ java -Xmx108G -jar /clusterfs/vector/home/groups/software/sl-6.x86_64/modules/Ge
 
 
 #!/bin/bash
+
 #SBATCH --job-name=GatTesta
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio2_htc
+
 #SBATCH --qos=rosalind_htc2_normal
+
 #SBATCH --mem-per-cpu=110G
+
 #SBATCH --nodes=1
+
 #SBATCH --ntasks=1
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILE2a.err
+
 #SBATCH --output=YOUR_STD_OUTFILE2a.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
+
 
 #load any modules you'll need
 module load GATK/3.6
@@ -236,20 +346,36 @@ java -Xmx108G -jar /clusterfs/vector/home/groups/software/sl-6.x86_64/modules/Ge
 #Standard Filtering
 
 #!/bin/bash
+
 #SBATCH --job-name=GatTesta
+
 #SBATCH --workdir=/global/scratch/jmcbulls/IMSWC
+
 #SBACTH --verbose
+
 #SBATCH --account=co_rosalind
+
 #SBATCH --partition=savio2_htc
+
 #SBATCH --qos=rosalind_htc2_normal
+
 #SBATCH --mem-per-cpu=110G
+
 #SBATCH --nodes=1
+
 #SBATCH --ntasks=1
+
 #SBATCH --time=24:00:00
+
 #SBATCH --error=YOUR_ERR_FILE2a.err
+
 #SBATCH --output=YOUR_STD_OUTFILE2a.out
+
 #SBATCH --mail-user=colicchio@berkeley.edu
+
 #SBATCH --mail-type=All
+
+
 
 #load any modules you'll need
 module load GATK/3.6
