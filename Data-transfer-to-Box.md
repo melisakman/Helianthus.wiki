@@ -25,6 +25,6 @@ For multiple files:
 
 `mput fileNamePattern*`#from Savio to Box; here * is a wild card that replaces any character thereafter, so this would upload files fileName1, fileName2, fileNameA, fileName_1 etc. all at once.
 
-Yo exit lftp with
+You exit lftp with
 
 `> bye`
